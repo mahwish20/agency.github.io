@@ -74,3 +74,37 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textare
 .cb-fab{background:linear-gradient(135deg,#c9f79a,#9be15d 55%,#43a326);color:#0c0c0e;box-shadow:0 10px 30px rgba(155,225,93,.45),0 6px 16px rgba(0,0,0,.2)}
 .cb-fab::after{display:none}.cb-fab svg{width:30px;height:30px}
 .qr{max-height:130px;overflow:auto}
+
+.copy{flex:0 0 100%;width:100%;margin:2rem 0 0;padding-top:1.25rem;border-top:1px solid rgba(128,128,128,.35);text-align:center;overflow-wrap:anywhere}.copy a{display:inline;color:inherit}
+
+/* full-width professional layout */
+:root{--edge:clamp(16px,3vw,56px)}
+@media(min-width:1500px){html{font-size:17px}}
+@media(min-width:2100px){html{font-size:18px}}
+.wrap{max-width:1680px;width:100%;padding-left:var(--edge);padding-right:var(--edge)}
+.nav{width:calc(min(1680px,100%) - 2 * var(--edge));top:8px;margin-top:8px;padding:6px 0}
+.nav .wrap{padding:0 14px}
+.sec{padding:2rem 0}
+.sec .mb-4{margin-bottom:1.25rem!important}
+.sec h2{line-height:1.12;margin-bottom:0}
+.hero{padding:1.5rem 0 2rem}
+.hero h1{font-size:clamp(2.5rem,5vw,5.4rem);max-width:14ch}
+.hero p{max-width:60ch;margin:1rem 0 1.25rem}
+.hero .row{align-items:stretch}
+.svc{height:100%}
+.work{padding:2rem clamp(1rem,2vw,2rem)}
+.rail{flex-wrap:wrap;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.plan{height:100%;display:flex;flex-direction:column}.plan .pill{margin-top:auto;justify-content:center}
+.faqbox,.cform{padding:1.75rem}
+.cta{padding:2.25rem 1.75rem}
+footer{padding:2rem 0 1.25rem}.ft{padding:1.5rem 0}
+.copy{margin-top:1.25rem;padding-top:1rem}
+.lhero{padding:2rem 0 1rem}
+@media(max-width:575px){.sec{padding:1.5rem 0}.work,.cta,.faqbox,.cform{padding:1.25rem}}
+html,body{overflow-x:clip}
+
+.sig{flex:0 0 100%;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:1rem;padding-right:80px}
+.sig a{display:inline;margin:0;color:inherit;overflow-wrap:anywhere}.sig span{display:inline-flex;align-items:center;gap:12px}
+.gem{width:11px;height:11px;transform:rotate(45deg);background:linear-gradient(135deg,#e6ff8a,#7cf01e 55%,#2fae00);box-shadow:0 0 6px #7cf01e,0 0 16px #7cf01e}
+@media(max-width:575px){.sig{justify-content:center;text-align:center;padding:0 0 70px}}
+.sig span{gap:6px}.sig .gem{margin-left:8px}
