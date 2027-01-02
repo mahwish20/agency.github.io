@@ -25,6 +25,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textare
 .lbody .closing{margin-top:2rem;padding:1.1rem 1.3rem;border-radius:16px;background:var(--bg);color:var(--ink);font-weight:500}
 .ft{padding:2.5rem 0;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
 .ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}.ft nav{display:flex;flex-wrap:wrap;gap:6px 18px}.ft a{text-decoration:none}.ft a:hover{color:var(--ink)}
+.ft .copy,.ft .sig{font-size:.75rem}
 @media (max-width:860px){.lgrid{grid-template-columns:1fr}.toc{position:static}.lbody{padding:1.4rem}}
 /* cookie banner */
 .ck{position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:200;max-width:430px;width:calc(100% - 36px);background:#0c0c0e;color:#f4f4f5;border:1px solid #34343b;border-radius:22px;padding:1.2rem;box-shadow:0 20px 50px rgba(0,0,0,.35)}

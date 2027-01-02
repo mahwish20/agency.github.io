@@ -250,6 +250,7 @@ footer p{color:var(--mut);font-size:.9rem}
 section[id],#cf{scroll-margin-top:100px}
 
 .copy{flex:0 0 100%;width:100%;margin:2rem 0 0;padding-top:1.25rem;border-top:1px solid rgba(128,128,128,.35);text-align:center;overflow-wrap:anywhere}.copy a{display:inline;color:inherit}
+.ft .copy,.ft .sig{font-size:.75rem}
 
 /* full-width professional layout */
 :root{--edge:clamp(16px,3vw,56px)}
